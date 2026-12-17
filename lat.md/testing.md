@@ -208,6 +208,12 @@ The marked outcome commits after a delivery restored the snapshot, ahead of that
 
 A marked event of another delivery that is ordered before an event the VM already consumed restarts the delivery from a fresh load.
 
+## Simulator CI gate
+
+[[.github/workflows/tests.yml]] requires [[.github/workflows/world-sim.yml]] on every runtime change. The docs and UI fast path skips it. The server-test label does not bypass this gate.
+
+[[workbench/sim-world/run.ts]] runs the [[workbench/sim-world/scenarios/index.ts#scenarios|scenario book]] in a separate process per engine and checks the recorded VM. CI attempts both even if one fails, publishes both reports, and propagates failure to `E2E Required Check`. Only the PR comment is best effort.
+
 ## Engine benchmarks
 
 [[.github/workflows/benchmarks.yml]] runs the deployed [[packages/core/e2e/benchmark.test.ts]] on Node and adds QuickJS on main, manual dispatches and QuickJS matrix PRs. The deployment selects the engine per run and the preflight verifies the persisted stamp.
