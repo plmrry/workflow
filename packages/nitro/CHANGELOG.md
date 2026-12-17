@@ -1,5 +1,16 @@
 # @workflow/nitro
 
+## 5.0.27
+
+### Patch Changes
+
+- Updated dependencies [[`7ed86df`](https://github.com/vercel/workflow/commit/7ed86dfbbab958b5a1af0d2d692099c406ac7b93), [`ef8213e`](https://github.com/vercel/workflow/commit/ef8213e11548892559b519efd64ce67bd7df5ed9)]:
+  - @workflow/core@5.13.1
+  - @workflow/builders@5.3.2
+  - @workflow/web@5.6.9
+  - @workflow/rollup@5.0.27
+  - @workflow/vite@5.1.2
+
 ## 5.0.26
 
 ### Patch Changes

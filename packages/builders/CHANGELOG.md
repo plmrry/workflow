@@ -1,5 +1,15 @@
 # @workflow/builders
 
+## 5.3.2
+
+### Patch Changes
+
+- [#6002](https://github.com/vercel/workflow/pull/6002) [`ef8213e`](https://github.com/vercel/workflow/commit/ef8213e11548892559b519efd64ce67bd7df5ed9) Thanks [@VaguelySerious](https://github.com/VaguelySerious)! - Resolve extensionless package.json subpath imports (`#lib/x`) in workflow files
+- Updated dependencies [[`7ed86df`](https://github.com/vercel/workflow/commit/7ed86dfbbab958b5a1af0d2d692099c406ac7b93)]:
+  - @workflow/core@5.13.1
+  - @workflow/utils@5.2.2
+  - @workflow/errors@5.3.2
+
 ## 5.3.1
 
 ### Patch Changes
